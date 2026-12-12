@@ -1,13 +1,13 @@
 {
-  "versionCode": 101613,
-  "versionName": "2.1.613",
-  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101613/LivingMotionCoach-v101613-release.apk",
-  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101613/LivingMotionCoach-latest.apk",
-  "sha256": "9297a57a74390ef930c156c07f6bf372a052bd99ef704a893bd2ac748742350e",
-  "apkSizeBytes": 311115032,
-  "changelog": "В дневнике питания и при редактировании порций теперь виден дробный вес, например 37,5 г.\n",
+  "versionCode": 101614,
+  "versionName": "2.1.614",
+  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101614/LivingMotionCoach-v101614-release.apk",
+  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101614/LivingMotionCoach-latest.apk",
+  "sha256": "1a793b3d3758c9a3711b96cc418e1b1e5c5019f807a9115f926af5123f7764df",
+  "apkSizeBytes": 329076995,
+  "changelog": "Новогоднее оформление Android. Новые зимние карточки, вход и анкета, «Аккаунт и данные» и дневник питания. Тему можно переключить в настройках.\n",
   "forceUpdate": false,
   "minVersionCode": 1,
-  "buildDate": "2026-12-09T17:53:13Z",
-  "commitSha": "097b74bedde500b28032e169384cc839597209c0"
+  "buildDate": "2026-12-12T08:33:09Z",
+  "commitSha": "2e6a14d9e0f0bb3d8c822bcc6658573fc19dda75"
 }
